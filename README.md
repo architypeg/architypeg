@@ -4,15 +4,6 @@ I'm an aspiring **Software Engineer** focused on building strong fundamentals in
 
 ---
 
-## 🚀 What I'm Working On
-
-* Strengthening DSA and problem‑solving skills (Java)
-* Building small to mid‑scale projects to understand backend & full‑stack fundamentals
-* Improving code quality, readability, and performance
-* Preparing for **Big Tech–level interviews**
-
----
-
 ## 🛠️ Tech Stack & Tools
 
 * **Languages:** Java, JavaScript
@@ -32,19 +23,3 @@ I'm an aspiring **Software Engineer** focused on building strong fundamentals in
 
 ---
 
-## 📈 Current Focus
-
-* Daily DSA practice
-* Core CS fundamentals
-* Turning small ideas into complete, well‑documented projects
-
----
-
-## 🤝 Let’s Connect
-
-* Open to collaboration, learning, and meaningful discussions around software engineering
-* Always improving, always building
-
----
-
-> *"Small improvements every day compound into massive results."*
